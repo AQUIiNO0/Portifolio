@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portifolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="particulas"></div>
+      <nav class="navegação">
+        <ul class="menu">
+          <li>
+            <a href="#inicio" class="menu-link">Início</a>
+          </li>
+          <li>
+            <a href="#sobre" class="menu-link">Sobre</a>
+          </li>
+          <li>
+            <a href="#projetos" class="menu-link">Projetos</a>
+          </li>
+          <li>
+            <a href="#contato" class="menu-link">Contato</a>
+          </li>
+        </ul>
+      </nav>
+
+      <main id="inicio" class="cabecalho">
+        <img src="img/perfil.png" alt="João Aquino" class="foto-perfil" />
+        <h1>João Victor Aquino</h1>
+        <p class="cabecalho-sub-titulo">Desenvolvedor Front End</p>
+      </main>
+      <section class="sobre" id="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+          <p class="sobre-paragrafo">
+            Estudante de Engenharia de Software com foco em desenvolvimento Front-End e experiência prática em projetos pessoais utilizando HTML, CSS, JavaScript e React. Busco oportunidade de estágio para aplicar meus conhecimentos, evoluir tecnicamente e contribuir no desenvolvimento de interfaces modernas e funcionais.
+          </p>
+        </div>
+      </section>
+
+      <section id="projetos" class="projetos">
+        <h2 class="projetos-titulos">Meus Projetos</h2>
+        <div class="projetos-caixa">
+          <div class="projetos-card">
+            <img src="img/Café.png" alt="projeto1" class="projeto-imagem" />
+            <div class="caixa-textos-projeto">
+              <h3 class="info-projetos">Cafeteria</h3>
+              <p class="paragrafo-projetos">Site sofisticado de Cafeteria</p>
+            </div>
+          </div>
+
+          <div class="projetos-card">
+            <img src="img/Relogio.png" alt="projeto2" class="projeto-imagem" />
+            <div class="caixa-textos-projeto">
+              <h3 class="info-projetos">Relogio</h3>
+              <p class="paragrafo-projetos">
+                Relogio feito com Javascript que mostra hora em tempo real
+              </p>
+            </div>
+          </div>
+          <div class="projetos-card">
+            <img
+              src="img/To-Do List.png"
+              alt="projeto3"
+              class="projeto-imagem"
+            />
+            <div class="caixa-textos-projeto">
+              <h3 class="info-projetos">To-Do List</h3>
+              <p class="paragrafo-projetos">
+                Site focado em criar lista de tarefas
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contato" id="contato">
+        <h2 class="contato-titulo">Contatos</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+          <div class="grupo-form">
+            <input placeholder="Nome" class="campo-form" id="nome">
+          </div>
+
+          <div class="grupo-form">
+            <textarea
+              class="campo-form"
+              placeholder="Digite sua mensagem" rows="4" id="mensagem"></textarea>
+          </div>
+
+          <button type="submit" class="botao-form">
+            Enviar para o Whatsapp
+          </button>
+        </form>
+      </section>
+  </body>
+  <script src="script.js"></script>
+</html>
